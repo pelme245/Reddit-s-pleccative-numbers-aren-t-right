@@ -96,3 +96,8 @@ Because numbers on the horizontal axis (`1`, `-1`) and the vertical axis (`i`, `
 
 ## Project Status
 Research notes / Conceptual draft. An intuitive rediscovery and formalization of complex numbers and 2D vector rotations.
+## Original Handwritten Notes / Оригинальные заметки
+
+| Page 1 / Страница 1 | Page 2 / Страница 2 |
+| :---: | :---: |
+| ![Notes Part 1](Фотографии/IMG-20261226-WA0020.jpeg) | ![Notes Part 2](Фотографии/IMG-20261226-WA0017.jpeg) |
